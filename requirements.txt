@@ -1,0 +1,5 @@
+requests
+youtube-transcript-api
+openai
+django>=4.2,<5.0
+

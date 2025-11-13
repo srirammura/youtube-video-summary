@@ -32,3 +32,6 @@ Thumbs.db
 *.tmp
 *.log
 
+# Django site artifacts
+db.sqlite3
+
